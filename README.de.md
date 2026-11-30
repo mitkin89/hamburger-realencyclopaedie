@@ -30,6 +30,11 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 - Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert: Digitalisate der Bayerischen Staatsbibliothek (Bd. 1 `bsb11604377`, Bd. 2 `bsb11604378`, Supplementbände) und für die Supplementbände V und VI der Scan des Internet Archive. Abkürzungen, Stellen und Verweise wurden per Skript ausgezeichnet.
 - Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Das Hebräische in den kleinen Fußnoten der Supplementbände ist nicht Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort.
 
+## Änderungen in 1.1.0 (30. 11. 2026)
+
+- Jeruschalmi-Stellen verweisen jetzt genauer als auf das Kapitel, wo Hamburger mehr angibt: die Halacha hinter dem Link („Pesachim 10. 5.“ → 10:5; 315 Stellen) oder Blatt und Spalte („S. 4 β“ → genaue Stelle über die Konkordanz Venedig/Krotoschin; 26).
+- Neu verlinkt: Sifre nach Piska (28) und Midrasch Tehillim / Schocher Tob nach Psalm (13).
+
 ## Lizenz
 
 - Jacob Hamburger (†1911): Das gedruckte Werk ist **gemeinfrei**.
@@ -37,6 +42,6 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 
 ## Zitieren
 
-Itkin, Igor Mendel (Hg.): *Hamburger, Real-Encyclopädie für Bibel und Talmud – digital edition*, Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24465434
+Itkin, Igor Mendel (Hg.): *Hamburger, Real-Encyclopädie für Bibel und Talmud – digital edition*, Version 1.1.0, 2026. https://doi.org/10.5281/zenodo.24465434
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
