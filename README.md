@@ -44,6 +44,10 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 - The pages were transcribed with Claude (Anthropic, 2026) from page images in eScriptorium: the digitizations of the Bayerische Staatsbibliothek (vol. 1 `bsb11604377`, vol. 2 `bsb11604378`, supplement volumes) and, for supplement volumes V and VI, the Internet Archive scan of the combined supplements. Abbreviations, references and cross-references were marked by script.
 - This is a working transcription, **not a critical edition**; it has not been proofread completely against the print. The Hebrew in the small footnotes of the supplement volumes has not been proofread. Please report errors as an issue, with headword.
 
+## Changes in 1.3.0 (2026-12-01)
+
+- Yalkut Shimoni references by remez („Jalkut I. § 165“, „Jalkut zu 1 M. §. 61“, „Jalkut Abschn. Emor Nr. 631“) are now linked (280). Each number is checked against the remez range of the book or weekly portion named; „Jalkut zu Ps. 90“ (a chapter, not a remez) stays unlinked.
+
 ## Changes in 1.2.0 (2026-12-01)
 
 - Mishnah references without a preceding “M”, including Hamburger's spelling with a full stop („Aboth 3. 15“, „Pea 2. 4“), are now linked (173).
@@ -61,6 +65,6 @@ The data were prepared for the free desktop library [Safran](https://github.com/
 
 ## Citation
 
-Itkin, Igor Mendel (ed.): *Hamburger, Real-Encyclopädie für Bibel und Talmud – digital edition*, version 1.2.0, 2026. https://doi.org/10.5281/zenodo.24465434
+Itkin, Igor Mendel (ed.): *Hamburger, Real-Encyclopädie für Bibel und Talmud – digital edition*, version 1.3.0, 2026. https://doi.org/10.5281/zenodo.24465434
 
 See [CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own DOI.

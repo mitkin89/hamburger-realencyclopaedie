@@ -30,6 +30,10 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 - Die Seiten wurden mit Claude (Anthropic, 2026) nach den Seitenbildern in eScriptorium transkribiert: Digitalisate der Bayerischen Staatsbibliothek (Bd. 1 `bsb11604377`, Bd. 2 `bsb11604378`, Supplementbände) und für die Supplementbände V und VI der Scan des Internet Archive. Abkürzungen, Stellen und Verweise wurden per Skript ausgezeichnet.
 - Das ist eine Arbeitstranskription, **keine kritische Edition**, und nicht vollständig gegen den Druck Korrektur gelesen. Das Hebräische in den kleinen Fußnoten der Supplementbände ist nicht Korrektur gelesen. Fehler bitte als Issue melden, mit Stichwort.
 
+## Änderungen in 1.3.0 (1. 12. 2026)
+
+- Jalkut-Schimoni-Stellen nach Remes („Jalkut I. § 165“, „Jalkut zu 1 M. §. 61“, „Jalkut Abschn. Emor Nr. 631“) sind jetzt verlinkt (280). Jede Nummer wird gegen den Remes-Bereich des genannten Buches oder Wochenabschnitts geprüft; „Jalkut zu Ps. 90“ (Kapitel, nicht Remes) bleibt unverlinkt.
+
 ## Änderungen in 1.2.0 (1. 12. 2026)
 
 - Mischna-Stellen ohne vorangestelltes „M“, auch in Hamburgers Schreibung mit Punkt („Aboth 3. 15“, „Pea 2. 4“), sind jetzt verlinkt (173).
@@ -47,6 +51,6 @@ Aufbau und Auszeichnung sind in der [englischen Fassung](README.md#contents) bes
 
 ## Zitieren
 
-Itkin, Igor Mendel (Hg.): *Hamburger, Real-Encyclopädie für Bibel und Talmud – digital edition*, Version 1.2.0, 2026. https://doi.org/10.5281/zenodo.24465434
+Itkin, Igor Mendel (Hg.): *Hamburger, Real-Encyclopädie für Bibel und Talmud – digital edition*, Version 1.3.0, 2026. https://doi.org/10.5281/zenodo.24465434
 
 Siehe [CITATION.cff](CITATION.cff). Jede Version wird auf Zenodo mit eigener DOI archiviert.
